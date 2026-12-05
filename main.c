@@ -5,15 +5,12 @@ void divmod(int x, int y, int *q, int *r);
 
 int main(void)
 {
-    int dividend;
-    int divisor;
+    int dividend = 0;
+    int divisor = 0;
     int quotient = 0;
     int remainder = 0;
 
-    if (scanf("%d %d", &dividend, &divisor) != 2)
-    {
-        return 0;
-    }
+    scanf("%d %d", &dividend, &divisor);
 
     if (divisor == 0)
     {
@@ -23,7 +20,7 @@ int main(void)
 
     divmod(dividend, divisor, &quotient, &remainder);
 
-   printf("%d,%d\n", quotient, remainder);
+    printf("%d,%d", quotient, remainder);
 
     return 0;
 }
