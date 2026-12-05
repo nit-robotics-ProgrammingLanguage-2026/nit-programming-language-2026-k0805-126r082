@@ -23,7 +23,7 @@ int main(void)
 
     divmod(dividend, divisor, &quotient, &remainder);
 
-    printf("%d,%d", quotient, remainder);
+   printf("%d,%d\n", quotient, remainder);
 
     return 0;
 }
