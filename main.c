@@ -12,7 +12,7 @@ int main(void)
 
     scanf("%d %d", &dividend, &divisor);
 
-    if (divisor == 0)
+  if (dividend <= 0 || divisor <= 0)
     {
         printf("NG");
         return 0;
